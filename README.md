@@ -21,3 +21,5 @@ and get selected for Google Summer of Code 2027.
 ## Learning Status
 
 I am preparing for open-source contributions through GSoC 2027.
+
+I am learning Git and GitHub for GSoC 2027.
