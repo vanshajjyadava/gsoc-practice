@@ -8,3 +8,12 @@ and get selected for Google Summer of Code 2027.
 - Installed Git
 - Learned Git basics
 - Created my first repository
+
+## Git Concepts Learned
+
+- Repository: A project tracked by Git.
+- Commit: A saved snapshot of changes.
+- Branch: An independent line of development.
+- Push: Upload local commits to GitHub.
+- Pull: Fetch and integrate remote changes.
+- Pull Request: Request to merge proposed changes.
