@@ -17,3 +17,7 @@ and get selected for Google Summer of Code 2027.
 - Push: Upload local commits to GitHub.
 - Pull: Fetch and integrate remote changes.
 - Pull Request: Request to merge proposed changes.
+
+## Learning Status
+
+I am learning Git and GitHub for GSoC 2027.
